@@ -192,8 +192,8 @@ a {
 
 .brand-logotype {
   width: auto;
-  height: 58px;
-  max-width: 280px;
+  height: 42px;
+  max-width: 190px;
   object-fit: contain;
   object-position: left center;
 }
@@ -1245,8 +1245,8 @@ a {
   }
 
   .brand-logotype {
-    height: 52px;
-    max-width: 250px;
+    height: 36px;
+    max-width: 165px;
   }
 
   .site-nav {
