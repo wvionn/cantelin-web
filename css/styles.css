@@ -190,6 +190,14 @@ a {
   transform: scale(1.04) rotate(-1deg);
 }
 
+.brand-logotype {
+  width: auto;
+  height: 58px;
+  max-width: 280px;
+  object-fit: contain;
+  object-position: left center;
+}
+
 .brand-star {
   width: 28px;
   height: 28px;
@@ -1236,8 +1244,9 @@ a {
     padding-bottom: 14px;
   }
 
-  .brand-logo--catalogue .brand-wordmark {
-    font-size: clamp(1.32rem, 5.8vw, 1.7rem);
+  .brand-logotype {
+    height: 52px;
+    max-width: 250px;
   }
 
   .site-nav {
